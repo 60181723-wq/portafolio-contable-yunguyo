@@ -1,4 +1,15 @@
 # portafolio-contable-yunguyo
+NOMBRES:
+
+LUCY A. MAMANI LIMACHI
+
+HERICA H. QUISPE SIHUAYRO
+
+DELIA M. CHURA ALEJO
+
+## CARRERA :
+CONTABILIDAD
+
 ## PRESENTACION
 
 Bienbenidos a mi portafolio digital de contabilidad
